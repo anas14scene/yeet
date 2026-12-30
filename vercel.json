@@ -11,6 +11,8 @@
     { "source": "/edibles/", "destination": "/ecom/edibles/", "permanent": false },
     { "source": "/cosmetics", "destination": "/ecom/cosmetics/", "permanent": false },
     { "source": "/cosmetics/", "destination": "/ecom/cosmetics/", "permanent": false },
+    { "source": "/products", "destination": "/ecom/products/", "permanent": false },
+    { "source": "/products/", "destination": "/ecom/products/", "permanent": false },
     { "source": "/ugc", "destination": "/ecom/ugc/", "permanent": false },
     { "source": "/ugc/", "destination": "/ecom/ugc/", "permanent": false },
     {
